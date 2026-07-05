@@ -1,0 +1,61 @@
+{
+	"name": "n8n-nodes-axiorank",
+	"version": "0.1.0",
+	"description": "AxioRank nodes for n8n. Trigger on AI agent security events and act on them: approve or deny holds, quarantine agents, and update alerts and incidents.",
+	"license": "MIT",
+	"homepage": "https://axiorank.com",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"axiorank",
+		"ai-agents",
+		"agent-security",
+		"secops",
+		"security",
+		"governance"
+	],
+	"author": {
+		"name": "Tejaswi Suresh",
+		"email": "tejaswi33@gmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/AxioRank/n8n-nodes-axiorank.git"
+	},
+	"bugs": {
+		"url": "https://github.com/AxioRank/n8n-nodes-axiorank/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/AxioRankApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/AxioRank/AxioRank.node.js",
+			"dist/nodes/AxioRankTrigger/AxioRankTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^19.0.4",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-axiorank.axioRank",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/AxioRank/n8n-nodes-axiorank#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/AxioRank/n8n-nodes-axiorank#readme"
+			}
+		]
+	}
+}
